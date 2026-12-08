@@ -1,6 +1,9 @@
 {
   "domain": "stromnetzgraz",
   "name": "Stromnetz Graz Smart Meter",
+  "categories": [
+    "energy.meters_monitoring"
+  ],
   "codeowners": [
     "@mgorfer"
   ],
