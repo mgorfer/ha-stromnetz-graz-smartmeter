@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stromnetz Graz Smart Meter",
+        "description": "Melde dich mit deinem Konto des Stromnetz-Graz-Webportals an (webportal.stromnetz-graz.at).",
+        "data": { "username": "E-Mail", "password": "Passwort" }
+      },
+      "reauth_confirm": {
+        "title": "Stromnetz Graz Smart Meter",
+        "description": "Das Portal hat das gespeicherte Passwort abgelehnt. Gib das aktuelle Passwort ein.",
+        "data": { "password": "Passwort" }
+      }
+    },
+    "error": {
+      "invalid_auth": "E-Mail oder Passwort ist falsch.",
+      "cannot_connect": "Das Stromnetz-Graz-Portal ist nicht erreichbar."
+    },
+    "abort": {
+      "already_configured": "Dieses Konto ist bereits eingerichtet.",
+      "reauth_successful": "Passwort aktualisiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Zählerstand kalibrieren",
+        "description": "Nur nötig, solange das Portal keine gültigen Zählerstände liefert. Gib einen Zählerstand von einer Rechnung und den Tag ein, für den er gilt (Tagesende); die Integration rechnet den Verbrauch seither dazu.",
+        "data": { "calibration_reading": "Zählerstand (kWh)", "calibration_date": "Gültig am Ende von" }
+      }
+    }
+  }
+}

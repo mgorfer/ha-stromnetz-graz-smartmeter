@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stromnetz Graz Smart Meter",
+        "description": "Log in with your Stromnetz Graz web portal account (webportal.stromnetz-graz.at).",
+        "data": { "username": "E-mail", "password": "Password" }
+      },
+      "reauth_confirm": {
+        "title": "Stromnetz Graz Smart Meter",
+        "description": "The portal rejected the saved password. Enter the current one.",
+        "data": { "password": "Password" }
+      }
+    },
+    "error": {
+      "invalid_auth": "E-mail or password is wrong.",
+      "cannot_connect": "The Stromnetz Graz portal is not reachable."
+    },
+    "abort": {
+      "already_configured": "This account is already set up.",
+      "reauth_successful": "Password updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Meter reading calibration",
+        "description": "Only needed while the portal provides no valid absolute meter readings. Enter a meter reading from a bill and the day it applies to (end of day); the integration adds the consumption since then.",
+        "data": { "calibration_reading": "Meter reading (kWh)", "calibration_date": "Valid at the end of" }
+      }
+    }
+  }
+}

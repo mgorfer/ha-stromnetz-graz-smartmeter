@@ -1,0 +1,17 @@
+{
+  "domain": "stromnetzgraz",
+  "name": "Stromnetz Graz Smart Meter",
+  "codeowners": [
+    "@mgorfer"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/mgorfer/ha-stromnetz-graz-smartmeter",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mgorfer/ha-stromnetz-graz-smartmeter/issues",
+  "requirements": [],
+  "version": "2.0.0"
+}
